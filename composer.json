@@ -1,0 +1,26 @@
+{
+    "name": "g4t/model-studio",
+    "description": "Eloquent model studio for Laravel — generates models with relationships and casts from your migration files, and detects drift between your schema and existing models.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "eloquent", "models", "generator", "migrations"],
+    "require": {
+        "php": "^8.0",
+        "laravel/framework": "^8.83|^9.0|^10.0|^11.0|^12.0|^13.0",
+        "g4t/schema-designer": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "G4T\\ModelStudio\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "G4T\\ModelStudio\\ModelStudioServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
