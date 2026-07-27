@@ -85,18 +85,6 @@ php artisan vendor:publish --tag=model-studio-config
 - `morphMany`/`morphedByMany` inverses can't be inferred reliably and are left to you.
 - Drift checks cover `$fillable`, `$casts`, and relation methods — not accessors, scopes, or observers (those are yours).
 
-## Local development (path repository)
-
-```json
-{
-    "repositories": [
-        { "type": "path", "url": "packages/g4t/model-studio", "options": { "symlink": true } }
-    ],
-    "require": {
-        "g4t/model-studio": "*@dev"
-    }
-}
-```
 
 ## License
 
